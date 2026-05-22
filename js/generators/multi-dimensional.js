@@ -33,8 +33,8 @@ function createSpatialStatement(a, b, dirCoord) {
     return {
         start: b, // Fixed: Next word is the subject
         end: a,   // Fixed: Base word is the object
-        relation: `is ${direction} of`,
-        reverse: `is ${reverseDirection} of`,
+        relation: `está al ${direction} de`,
+        reverse: `está al ${reverseDirection} de`,
         relationMinimal: dirStringMinimal(spatialCoord),
         reverseMinimal: dirStringMinimal(inverse(spatialCoord)),
     };

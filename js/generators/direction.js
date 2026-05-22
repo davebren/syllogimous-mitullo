@@ -224,8 +224,8 @@ class Direction2D {
         return {
             start: b,
             end: a,
-            relation: `is ${direction} of`,
-            reverse: `is ${reverseDirection} of`,
+            relation: `está al ${direction} de`,
+            reverse: `está al ${reverseDirection} de`,
             relationMinimal: dirStringMinimal(dirCoord),
             reverseMinimal: dirStringMinimal(inverse(dirCoord)),
         }
@@ -296,8 +296,8 @@ class Direction3D {
         return {
             start: b,
             end: a,
-            relation: `is ${direction} of`,
-            reverse: `is ${reverseDirection} of`,
+            relation: `está al ${direction} de`,
+            reverse: `está al ${reverseDirection} de`,
             relationMinimal: dirStringMinimal(dirCoord),
             reverseMinimal: dirStringMinimal(inverse(dirCoord)),
         }
@@ -358,8 +358,8 @@ class Direction4D {
         // Use temporalLayers (same as 5D/6D) for consistent time vocabulary:
         // "was before" / "is simultaneous with" / "will be after"
         const temporal = temporalLayers[dirCoord[3] + 1];
-        const spatialRelation = `is ${direction} of`;
-        const reverseSpatialRelation = `is ${reverseDirection} of`;
+        const spatialRelation = `está al ${direction} de`;
+        const reverseSpatialRelation = `está al ${reverseDirection} de`;
         return {
             start: b,
             end: a,
@@ -2337,8 +2337,8 @@ class AnchorSpaceV2 {
         return {
             start: b,
             end: a,
-            relation: `is ${direction} of`,
-            reverse: `is ${reverseDirection} of`,
+            relation: `está al ${direction} de`,
+            reverse: `está al ${reverseDirection} de`,
             relationMinimal: dirStringMinimal(dirCoord),
             reverseMinimal: dirStringMinimal(inverse(dirCoord)),
         };
